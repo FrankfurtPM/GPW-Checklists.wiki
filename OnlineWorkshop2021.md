@@ -20,4 +20,33 @@ Chat:
 
 ## Streaming
 
-## ...
+### Vorträge
+
+  Mediendatei -> OBS -> Streamingdienst(e)
+
+### Live-Anteile
+
+  Vortragender -\
+  Vortragender -+
+  Vortragender -+ => https://obs.ninja -> OBS ->> Streamingdienst(e)
+  Moderator    -/
+
+## Whiteboard für Diskussionen
+
+https://conceptboard.com
+
+## Voice/Videochat
+
+Passwort noch vergeben!
+
+### Lounge
+
+https://meet.jit.si/gpw2021-lounge1
+
+https://meet.jit.si/gpw2021-lounge2
+
+### Social (?)
+
+Raum noch einrichten, Passwort noch vergeben
+
+https://gather.town
