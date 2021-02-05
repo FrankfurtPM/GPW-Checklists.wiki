@@ -87,11 +87,14 @@ Check that xrdp only listens locally
 
 # Reconnect through ssh+rdesktop
 
-Set up the tunnel
+## Set up the tunnel
 
-    ssh gpw@videoenc -L 3389:127.0.0.2:13389 -N
+    ssh gpw@videoenc -f -L 3389:127.0.0.2:13389 sleep 10
 
-Connect to the desktop
+This tunnel will close after 10 seconds, but existing connections will be
+kept alive. So within the next 10 seconds, launch the next command.
+
+## Connect to the desktop
 
     rdesktop -u gpw -p oh-so-secret localhost:3389 -g 1920x1200
 
