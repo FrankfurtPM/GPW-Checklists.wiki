@@ -16,3 +16,15 @@ GermanPerlWorkshop - https://app.element.io/#/room/!PiulVZaQigPPfKnHTG:matrix.or
 
 Einladungslink: noch nicht erstellt, aber wahrscheinlich nach dem gleichen Muster wie oben.
 
+# UsherBot
+
+Macht die Ansagen während der Live-Teile:
+
+  * This talk (well, Q&A) ends in 5 minutes
+  * This talk (well, Q&A) ends in 1 minute, last question!
+
+  * If the speakers are available, they'll be hanging out in #perl-perl_raku_welcome:fosdem.org
+    (well, #lounge1 #lounge2 , cycling these )
+
+  * Mention direct link to video stream .m3u8?!
+
