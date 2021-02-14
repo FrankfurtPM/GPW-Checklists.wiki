@@ -52,12 +52,12 @@ Die Größe der Bildschirmaufnahme soll 1920x1080 sein:
 
   * Präsentationsprogramm starten
 
-  * Im Kontextmenü der Bildschirmaufnahme "Transform -> Edit Transform" auswählen
+  * Im Kontextmenü der Bildschirmaufnahme "Eigenschaften" auswählen
 
   * Dort das aufzunehmende Fenster (oder den Bildschirm) auswählen
 
-![OBS-Recording-Select-Window](https://user-images.githubusercontent.com/142199/107882152-0cbb4680-6ee8-11eb-8e36-da5e7a3317aa.png)
 ![OBS-Recording-Window-Properties](https://user-images.githubusercontent.com/142199/107882155-10e76400-6ee8-11eb-9f50-bd1b3ed053ec.png)
+![OBS-Recording-Select-Window](https://user-images.githubusercontent.com/142199/107882152-0cbb4680-6ee8-11eb-8e36-da5e7a3317aa.png)
 
 # Optional Sprecherkamera einblenden / Speaker camera
 
