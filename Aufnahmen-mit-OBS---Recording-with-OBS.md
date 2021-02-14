@@ -2,6 +2,9 @@
 
 Homepage: https://obsproject.com/
 
+OBS ist eine freie Software zum Aufzeichnen (und Streamen)
+von Videos.
+
 ## OBS installieren
 
 Vorkompilierte Pakete unter
