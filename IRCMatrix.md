@@ -14,7 +14,7 @@ Einladungslink: https://matrix.to/#/!EmDLxCTpArNDaEfgJr:matrix.org?via=matrix.or
 
 GermanPerlWorkshop - https://app.element.io/#/room/!PiulVZaQigPPfKnHTG:matrix.org
 
-Einladungslink: noch nicht erstellt, aber wahrscheinlich nach dem gleichen Muster wie oben.
+Einladungslink: https://matrix.to/#/#GermanPerlWorkshop:matrix.org?via=matrix.org
 
 # UsherBot
 
