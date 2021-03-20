@@ -7,18 +7,18 @@
 
 4. Tell speaker "You're live"
 
-5. Press "unmute" for the current speaker
+5. Moderator presses "unmute" for the current speaker
 
-6. Press "Add to scene" for the current speaker
+6. Moderator press "Add to scene" for the current speaker
 
 7. Timer starts
 
 8. Timer stops
 
-9. Play gong
+9. Moderator plays gong
 
-10. Play applause
+10. Moderator plays applause
 
-11. Press "mute" for the current speaker
+11. Moderator presses "mute" for the current speaker
 
-12. Press "remove from scene" for the current speaker
+12. Moderator presses "remove from scene" for the current speaker
