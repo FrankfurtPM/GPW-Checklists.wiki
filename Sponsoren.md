@@ -1,6 +1,13 @@
 # Sponsoren ab 2010
 
-## 2021 Leipzig
+## 2022 Leipzig
+
+## 2021 <s>Leipzig</s> Online
+
+* United Domains
+* Strato
+* Edument
+* Perl-Services.de
 
 ## 2020 Erlangen
 
