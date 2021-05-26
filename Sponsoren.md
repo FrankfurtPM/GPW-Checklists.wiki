@@ -1,16 +1,12 @@
 # Sponsoren ab 2010
 
-## 2022 Leipzig
-
-* Edument
-* Geizhals
-* Strato
-* United Domains
+## 2022 <u>Leipzig</u>
 
 ## 2021 <s>Leipzig</s> Online
 
 * United Domains
 * Strato
+* Geizhals
 * Edument
 * Perl-Services.de
 
