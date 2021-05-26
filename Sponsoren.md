@@ -2,6 +2,11 @@
 
 ## 2022 Leipzig
 
+* Edument
+* Geizhals
+* Strato
+* United Domains
+
 ## 2021 <s>Leipzig</s> Online
 
 * United Domains
