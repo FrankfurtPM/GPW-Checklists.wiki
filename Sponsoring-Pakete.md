@@ -1,3 +1,35 @@
+2022 (tbd)
+
+2021 (online)
+=============
+#### 350 €:
+
+  mit einer Kurzbeschreibung des Unternehmens/der Organisation auf der
+  Webseite, ein gelieferter Flyer für die Konferenztasche & ein A4 Plakat
+  an der Pinwand.
+
+  Online/Videoaufzeichnung:
+      Nennung auf den "Pausenzeichen" (15s)
+
+#### 750 €:
+  Auf das gedruckte Programmheft verzichten wir dieses Jahr, da die Zahl der
+  zu druckenden Exemplare und das Risiko, dass es gar keine
+Präsenzveranstaltung
+  gibt, zu hoch sind.
+
+  Bei Online/Videoaufzeichnung Logo auf der Sponsorenseite
+  im Abspann (15s)
+
+#### 1500 €:
+
+  Bei Online/Videoaufzeichnung Logo auf der Titelseite im
+  Vorspann (5s)
+
+  Bei Präsenzveranstaltung
+  zusätzlich ein Aufsteller im Vortragsraum
+  ein A3 Plakat an der Pinwand und auf Wunsch 1
+  Business-Eintrittskarte
+
 2018
 ====
 
