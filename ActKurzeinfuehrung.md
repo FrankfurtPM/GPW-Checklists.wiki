@@ -12,23 +12,23 @@ werden von initial von Frankfurt.pm vergeben. Wenn irgendwo Rechte fehlen, bitte
 ## Vom Repository ins Internet
 
 Im Repository (z.B. das Repository von
-[2019](https://github.com/Act-Conferences/gpw2019)) gibt es zwei
+[2022](https://github.com/Act-Conferences/gpw2022)) gibt es zwei
 Branches. Was auch immer dorthin gepusht wird, erscheint in wenigen
 Minuten auf der entsprechenden Webseite:
 
-   * `master` - wird veröffentlicht auf dem Testserver [http://test.mongueurs.net/gpw2019/]
-   * `production` - wird veröffentlicht auf dem offiziellen Server [http://act.yapc.eu/gpw2019/index.html]
+   * `master` - wird veröffentlicht auf dem Testserver [http://test.mongueurs.net/gpw2022/]
+   * `production` - wird veröffentlicht auf dem offiziellen Server [http://act.yapc.eu/gpw2022/index.html]
 
 Der Prozess läuft also wie folgt:
 
    1. Inhalte im Branch `master` lokal bearbeiten
    2. `git commit` + `git push`
    3. Kaffee kochen
-   4. Prüfen auf dem [Testserver](http://test.mongueurs.net/gpw2022/) [2022][Testserver](http://test.mongueurs.net/gpw2022/)
+   4. Prüfen auf dem [Testserver](http://test.mongueurs.net/gpw2022/) [2022](http://test.mongueurs.net/gpw2022/)
    5. Falls nicht ok: goto 1, wenn alles in Ordnung: `git rebase master` im Branch `production`
    6. `git push origin production`
    7. Kaffee trinken
-   8. Letzter Check auf der [offiziellen Webseite](http://act.yapc.eu/gpw2019/index.html)
+   8. Letzter Check auf der [offiziellen Webseite](http://act.yapc.eu/gpw2022/index.html)
 
 
 ## Inhalt des Repository
