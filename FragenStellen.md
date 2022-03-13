@@ -55,7 +55,45 @@ docker exec -it etherpad more APIKEY.txt
 
 ## Matterbridge
 
-[Matterbridge](https://github.com/42wim/matterbridge) kann verschiedenste Quellen und Ziele miteinander verbinden.
+[Matterbridge](https://github.com/42wim/matterbridge) kann verschiedenste Quellen und Ziele miteinander verbinden. Auch hier nutzen wir das vorgefertigte Docker-Image:
+
+```
+docker pull 42wim/matterbridge:stable
+```
+
+Bevor wir den Docker-Container starten, müssen wir in einer _matterbridge.toml_-Datei die Verbindungen konfigurieren:
+
+```toml
+[[gateway]]
+name="gateway1"
+enable=true
+
+[api.myapi]
+BindAddress="127.0.0.1:4242"
+Buffer=1000
+RemoteNickFormat="{NICK}"
+
+[matrix.gpw]
+Server="https://matrix.org"
+Login="gpw-fragebot"
+Password="<frag_renee>"
+
+[[gateway.inout]]
+account="matrix.gpw"
+channel="#!PhELCblrFTwBBlWfhc:matrix.org"
+
+[[gateway.inout]]
+account="api.myapi"
+channel="api"
+```
+
+Nachdem die Konfiguration angepasst ist, kann der Container gestartet werden:
+
+```
+docker run --detach --restart unless-stopped \
+    --mount "type=bind,source=$(pwd)/matterbridge,target=/etc/matterbridge,readonly" \
+    42wim/matterbridge:stable
+```
 
 ## Fragebot
 
