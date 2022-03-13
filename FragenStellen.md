@@ -14,10 +14,11 @@ Die Anwendungen laufen in der Regel auf Ubuntu-Maschinen. Für den Betrieb wird 
 
 * Docker
 * Perl >= 5.20
+* Tools für die Installation von Modulen
 * cpanminus
 
 ```
-sudo apt-get install docker.io cpanminus
+sudo apt-get install docker.io cpanminus build-essential
 ```
 
 ## Etherpad
@@ -31,21 +32,26 @@ docker pull etherpad/etherpad
 Anschließend starten wir einen Container:
 
 ```
+docker run --detach --restart=always --publish 80:9001 \
+    -e "ADMIN_PASSWORD=somepassword" \
+    -e "TITLE=Etherpad GPW<year>" \
+    -e "EDIT_ONLY=true" \
+    -e "SUPPRESS_ERRORS_IN_PAD_TEXT=true" \
+    -e "DEFAULT_PAD_TEXT=Welcome to GPW<year>" \
+    --name etherpad etherpad/etherpad
 ```
 
-Da wir kein eigenes Image bauen wollen, aber doch ein paar Einstellungen vornehmen wollen, gehen wir in den Container:
-
-```
-```
-
-Zum Abschluss starten wir den Container neu, damit die Änderungen greifen:
-
-```
-```
+Mit _EDIT\_ONLY_, können nur über die API neue Pads erstellt werden. Das wählen wir, damit kein Unfug von irgendwelchen Bots getrieben werden kann.
 
 ### Erstellen der verschiedenen Etherpads
 
 Das [Act!](https://act.yapc.eu) bietet für Mitglieder der Gruppe _talk\_admin_ die Möglichkeit, die eingereichten Vorträge zu exportieren. Dabei kommt eine CSV-Datei heraus, die als Basis für die Erstellung der Etherpads dient. Die Pads werden dann durch das Skript [create_etherpads.pl](https://github.com/FrankfurtPM/GPW-scripts/blob/master/schedule/create_etherpads.pl) erzeugt. Durch das Skript wird auch gleichzeitig eine YAML-Datei erzeugt, die für den Fragebot noch genutzt wird.
+
+In dem Skript wird der _APIKEY_ der Etherpad-Instanz benötigt. Dazu lesen wir die Datei _APIKEY.txt_ im Container aus:
+
+```
+docker exec -it etherpad more APIKEY.txt
+```
 
 ## Matterbridge
 
