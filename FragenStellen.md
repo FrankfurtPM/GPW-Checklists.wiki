@@ -80,7 +80,7 @@ Password="<frag_renee>"
 
 [[gateway.inout]]
 account="matrix.gpw"
-channel="#!PhELCblrFTwBBlWfhc:matrix.org"
+channel="#<channel>:matrix.org"
 
 [[gateway.inout]]
 account="api.myapi"
@@ -92,6 +92,7 @@ Nachdem die Konfiguration angepasst ist, kann der Container gestartet werden:
 ```
 docker run --detach --restart unless-stopped \
     --mount "type=bind,source=$(pwd)/matterbridge,target=/etc/matterbridge,readonly" \
+    --name matterbridge \
     42wim/matterbridge:stable
 ```
 
@@ -108,4 +109,18 @@ Für den Fragebot werden einige zusätzliche Perl-Module benötigt. Diese könne
 ```
 cd question-bot
 sudo cpanm --installdeps .
+```
+
+Im nächsten Schritt müssen die Konfigurationsdateien erstellt werden. Das ist zum einen die Konfiguration für den Bot an sich:
+
+_conf/bot.yml_:
+```yaml
+```
+
+Der Inhalt für die Datei _conf/talks.yml_ sollte bereits mit dem Skript [create_etherpads.pl](https://github.com/FrankfurtPM/GPW-scripts/blob/master/schedule/create_etherpads.pl) erzeugt worden sein. Wenn nicht, dann jetzt das Skript ausführen und die erstellte Datei _talks.yml_ nach _conf/talks.yml_ kopieren.
+
+Anschließend den Bot mit diesem Befehl starten:
+
+```
+
 ```
