@@ -1,4 +1,4 @@
-Bei reinen Online- oder bei Hybridveranstaltungen nutzen wir Etherpad und Matrix zum Sammeln von Fragen. Als Chattool nutzen wir [Matrix](https://github.com/FrankfurtPM/GPW-Checklists/wiki/Join-Matrix-Chat). Darin können die Teilnehmer normal chatten, während der Vortragszeit aber Fragen mit "F:" kennzeichnen, z.B. "F: Gibt es den Beispielcode irgendwo zum herunterladen?". Wir haben einen [kleinen Fragebot](https://github.com/moseschmiedel/question-bot), der über Matterbridge ebenfalls in dem Matrix-Kanal ist und diese Fragen in ein Etherpad schreibt.
+Bei reinen Online- oder bei Hybridveranstaltungen nutzen wir Etherpad und Matrix zum Sammeln von Fragen. Als Chattool nutzen wir [Matrix](https://github.com/FrankfurtPM/GPW-Checklists/wiki/Join-Matrix-Chat). Darin können die Teilnehmer normal chatten, während der Vortragszeit aber Fragen mit "F:" kennzeichnen, z.B. "F: Gibt es den Beispielcode irgendwo zum herunterladen?". Wir haben einen [kleinen Fragebot](https://github.com/reneeb/question-bot), der ebenfalls in dem Matrix-Kanal ist und diese Fragen in ein Etherpad schreibt.
 
 Damit sind die Fragen und auch die Antworten in einem Pad gesammelt und können in der abschließenden Fragerunde beantwortet werden.
 
@@ -53,55 +53,12 @@ In dem Skript wird der _APIKEY_ der Etherpad-Instanz benötigt. Dazu lesen wir d
 docker exec -it etherpad more APIKEY.txt
 ```
 
-## Matterbridge
-
-[Matterbridge](https://github.com/42wim/matterbridge) kann verschiedenste Quellen und Ziele miteinander verbinden. Auch hier nutzen wir das vorgefertigte Docker-Image:
-
-```
-docker pull 42wim/matterbridge:stable
-```
-
-Bevor wir den Docker-Container starten, müssen wir in einer _matterbridge.toml_-Datei die Verbindungen konfigurieren:
-
-```toml
-[[gateway]]
-name="gateway1"
-enable=true
-
-[api.myapi]
-BindAddress="127.0.0.1:4242"
-Buffer=1000
-RemoteNickFormat="{NICK}"
-
-[matrix.gpw]
-Server="https://matrix.org"
-Login="gpw-fragebot"
-Password="<frag_renee>"
-
-[[gateway.inout]]
-account="matrix.gpw"
-channel="#<channel>:matrix.org"
-
-[[gateway.inout]]
-account="api.myapi"
-channel="api"
-```
-
-Nachdem die Konfiguration angepasst ist, kann der Container gestartet werden:
-
-```
-docker run --detach --restart unless-stopped \
-    --mount "type=bind,source=$(pwd)/matterbridge,target=/etc/matterbridge,readonly" \
-    --name matterbridge \
-    42wim/matterbridge:stable
-```
-
 ## Fragebot
 
 Zuerst wird das Repository geklont:
 
 ```
-git clone https://github.com/moseschmiedel/question-bot
+git clone https://github.com/reneeb/question-bot
 ```
 
 Für den Fragebot werden einige zusätzliche Perl-Module benötigt. Diese können mit _cpanminus_ installiert werden:
@@ -115,6 +72,18 @@ Im nächsten Schritt müssen die Konfigurationsdateien erstellt werden. Das ist 
 
 _conf/bot.yml_:
 ```yaml
+---
+bot:
+  question_prefix: 'F:'
+matrix:
+  server: matrix.org
+  user: gpw-fragebot
+  password: <password>
+  room: '#GermanPerlWorkshop:matrix.org'
+etherpad:
+  url: http://pad.german-perl-workshop.de/
+  apikey: <the_api_key>
+  title_prefix: [Fragen]
 ```
 
 Der Inhalt für die Datei _conf/talks.yml_ sollte bereits mit dem Skript [create_etherpads.pl](https://github.com/FrankfurtPM/GPW-scripts/blob/master/schedule/create_etherpads.pl) erzeugt worden sein. Wenn nicht, dann jetzt das Skript ausführen und die erstellte Datei _talks.yml_ nach _conf/talks.yml_ kopieren.
@@ -122,5 +91,5 @@ Der Inhalt für die Datei _conf/talks.yml_ sollte bereits mit dem Skript [create
 Anschließend den Bot mit diesem Befehl starten:
 
 ```
-
+perl question-bot.pl --config ../bot.yml --talks ../talks.yml
 ```
