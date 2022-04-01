@@ -10,9 +10,12 @@
 * Möglichst gute Anbindung von Unterkünften
 * Technische Ausstattung klären
   * VGA? HDMI?
+  * Ist ein Beamer bereits vorhanden?
   * Sind ggf. Adapter vorhanden?
   * Werden Steckdosen Leisten/Mehrfachstecker benötigt?
   * Ton/Mikros
+    * am besten Lavalier- oder Headset-Mikrofon, damit man die Hände frei hat.
+    * Bei Tontechnik auch darauf achten dass die Aufnahmerechner angeschlossen werden können
 * Mindestens ein Raum sollte duch die Orga abschließbar sein
 * Erfahrungswert aus München (2019): Einen Monat vor der Veranstaltung
   hatten sich erst 60 von 80 Teilnehmern angemeldet. Man braucht also
