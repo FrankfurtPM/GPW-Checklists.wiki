@@ -12,7 +12,7 @@ werden von initial von Frankfurt.pm vergeben. Wenn irgendwo Rechte fehlen, bitte
 ## Vom Repository ins Internet
 
 Im Repository (z.B. das Repository von
-[2023](https://github.com/Act-Conferences/gpw2023)) gibt es zwei
+[2024](https://github.com/Act-Conferences/gpw2024)) gibt es zwei
 Branches. Was auch immer dorthin gepusht wird, erscheint in wenigen
 Minuten auf der entsprechenden Webseite:
 
@@ -24,11 +24,11 @@ Der Prozess läuft also wie folgt:
    1. Inhalte im Branch `master` lokal bearbeiten
    2. `git commit` + `git push`
    3. Kaffee kochen
-   4. Prüfen auf dem [Testserver](https://test.mongueurs.net/gpw2023/) [2023](https://test.mongueurs.net/gpw2023/)
+   4. Prüfen auf dem [Testserver](https://test.mongueurs.net/gpw2024/) [2024](https://test.mongueurs.net/gpw2024/)
    5. Falls nicht ok: goto 1, wenn alles in Ordnung: `git rebase master` im Branch `production`
    6. `git push origin production`
    7. Kaffee trinken
-   8. Letzter Check auf der [offiziellen Webseite](https://act.yapc.eu/gpw2023/index.html)
+   8. Letzter Check auf der [offiziellen Webseite](https://act.yapc.eu/gpw2024/index.html)
 
 
 ## Inhalt des Repository
