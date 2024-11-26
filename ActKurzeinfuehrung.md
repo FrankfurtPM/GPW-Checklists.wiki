@@ -66,6 +66,15 @@ Viele Sachen können über die act.ini konfiguriert werden.
  * Registration: Abschnitt '[registration]', Wert 'open' 
  * Call for Papers: Wert 'submissions_open'
  * Preise
+    * Preise fuer Tickets
+
+        [product_registration_price1]
+        name_en     = Standard Ticket (Private)
+
+    * Andere Produkte mit auffuehren als Whitespace-getrennte Liste
+
+        products    = registration lunch
+
  * Räume: Abschnitt '[rooms]', von der lokalen Orga zu befüllen
 
 ### Änderungen in der act.ini
